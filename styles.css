@@ -278,6 +278,7 @@ img, svg { max-width: 100%; }
 .hero-media img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius);
@@ -393,6 +394,7 @@ img, svg { max-width: 100%; }
 .why-media img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
