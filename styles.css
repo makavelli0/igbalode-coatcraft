@@ -626,6 +626,7 @@ a.contact-card:focus-visible { outline: 2px solid var(--silver); outline-offset:
   font-family: var(--font-head);
   font-weight: 700;
   color: var(--silver);
+  text-decoration: none;
 }
 .footer-brand strong { color: var(--ice); }
 .footer-tag { grid-area: tag; margin: 0; font-size: .92rem; color: var(--muted); }
