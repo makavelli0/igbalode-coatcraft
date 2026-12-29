@@ -176,6 +176,7 @@ img, svg { max-width: 100%; }
 
 .nav-toggle {
   display: none;
+  flex: none;
   flex-direction: column;
   justify-content: center;
   gap: 5px;
@@ -656,6 +657,17 @@ a.contact-card:focus-visible { outline: 2px solid var(--silver); outline-offset:
   .cta-band { padding: 56px 0; }
   .photo-band img { height: 360px; }
   .photo-band-copy { padding-bottom: 24px; }
+}
+
+@media (max-width: 420px) {
+  .header-inner { gap: 12px; }
+  .brand { gap: 8px; min-width: 0; font-size: 15px; }
+  .brand-text { overflow: hidden; text-overflow: ellipsis; }
+  .brand-logo { height: 40px; }
+}
+
+@media (max-width: 360px) {
+  .brand { font-size: 13.5px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
