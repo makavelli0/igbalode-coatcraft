@@ -667,12 +667,12 @@ a.contact-card:focus-visible { outline: 2px solid var(--silver); outline-offset:
   .why-grid { grid-template-columns: 1fr; gap: 48px; }
   .section { padding: 80px 0; }
   .hero { min-height: 640px; padding: calc(var(--header-h) + 56px) 0 64px; }
-  .hero-bg img { object-position: center 30%; }
+  .hero-bg img { object-position: center 45%; }
   .hero::before {
     background:
       radial-gradient(ellipse 70% 50% at 10% 95%, rgba(215, 25, 32, .2), rgba(215, 25, 32, 0) 70%),
-      linear-gradient(180deg, rgba(17, 17, 17, .82) 0%, rgba(17, 17, 17, .58) 38%, rgba(17, 17, 17, .82) 72%, rgba(17, 17, 17, .96) 100%),
-      linear-gradient(90deg, rgba(17, 17, 17, .8) 0%, rgba(17, 17, 17, .35) 60%, rgba(17, 17, 17, .5) 100%);
+      linear-gradient(180deg, rgba(17, 17, 17, .78) 0%, rgba(17, 17, 17, .3) 40%, rgba(17, 17, 17, .68) 72%, rgba(17, 17, 17, .94) 100%),
+      linear-gradient(90deg, rgba(17, 17, 17, .7) 0%, rgba(17, 17, 17, .2) 55%, rgba(17, 17, 17, .35) 100%);
   }
   .hero-copy { max-width: 620px; }
 }
